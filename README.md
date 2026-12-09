@@ -1,5 +1,7 @@
 # FriendlyEats (Web)
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/Jutt6444/friendlyeats-web?utm_source=badge)
+
 ## Introduction
 
 FriendlyEats is a restaurant recommendation app built on Cloud Firestore.
