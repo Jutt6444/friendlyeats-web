@@ -25,3 +25,12 @@ npm run dev
 
 1. While on `http://localhost:3000/` within your browser, click the "Sign in" button in the top right corner and sign in.
 2. In the dropdown menu in the top right menu, select "Add sample restaurants".
+
+#### Benchmarks
+
+The `bench/` folder has benchmarks for the server-side rendering of the pages and for the sample data generator. They run with [Vitest](https://vitest.dev/guide/benchmarking) and [CodSpeed](https://codspeed.io), which measures them on every pull request.
+
+```sh
+npm i
+npm run bench
+```
